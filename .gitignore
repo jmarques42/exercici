@@ -1,0 +1,22 @@
+# Ignore nested git metadata and environment files
+.git
+Financeiro/.git
+trabalho/.git
+
+# Python environment and caches
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.example
+
+# Packaging and IDE files
+*.egg-info/
+*.pytest_cache/
+.mypy_cache/
+*.vscode/
+.DS_Store
